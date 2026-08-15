@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آتلیه سیمرغ — خانهٔ جواهرات اساطیری</title>
+  <meta name="description" content="خزانه‌ای از زیورآلات محدود، الهام‌گرفته از اساطیر ایران؛ هر قطعه یک افسانه است." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a class="logo" href="#top">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M24 4c2 7 8 12 14 14-6 2-12 7-14 14-2-7-8-12-14-14 6-2 12-7 14-14z" />
+        <circle cx="24" cy="24" r="3.2" />
+      </svg>
+      <span>
+        <b>سیمرغ</b>
+        <small>ATELIER</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="منو">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#collection">خزانه</a></li>
+      <li><a href="#eras">دوره‌ها</a></li>
+      <li><a href="#atelier">آتلیه</a></li>
+      <li><a href="#journal">قصه‌ها</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="جستجو">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="wishBtn" aria-label="علاقه‌مندی‌ها">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>
+        <i id="wishCount">0</i>
+      </button>
+      <button class="icon-btn bag" id="cartBtn" aria-label="سبد">
+        <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V7a3 3 0 016 0v1"/></svg>
+        <i id="cartCount">0</i>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="goldDust" class="gold-dust"></canvas>
+    <p class="watermark">SIMURGH</p>
+    <div class="hero-copy">
+      <p class="eyebrow">خانهٔ جواهرات اساطیری · نسخه‌های محدود</p>
+      <h1>هر قطعه،<br /><em>یک افسانه</em></h1>
+      <p class="lede">
+        زیورآلاتی که از خزانهٔ اسطوره، دربار و آسمان ایران بازآفرینی شده‌اند.
+        فیروزهٔ نیشابور، یاقوت بدخشان، و طلای عیار ۱۸ — هر کدام با قصهٔ خودش.
+      </p>
+      <div class="hero-cta">
+        <a class="btn gold" href="#collection">ورود به خزانه</a>
+        <a class="btn ghost" href="#atelier">نوبت بازدید خصوصی</a>
+      </div>
+    </div>
+    <figure class="hero-relic">
+      <div class="relic-ring">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80" alt="آویز طلایی سیمرغ" />
+      </div>
+      <figcaption>
+        <span>قطعهٔ ۰۴۷</span>
+        <strong>آویز سیمرغ</strong>
+        <em>نسخهٔ ۷ از ۲۱</em>
+      </figcaption>
+    </figure>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>فیروزهٔ نیشابور</span><span>یاقوت بدخشان</span><span>طلای عیار ۱۸</span><span>مروارید خلیج</span><span>عقیق یمن</span><span>زمرد پنجشیر</span>
+        <span>فیروزهٔ نیشابور</span><span>یاقوت بدخشان</span><span>طلای عیار ۱۸</span><span>مروارید خلیج</span><span>عقیق یمن</span><span>زمرد پنجشیر</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="eras" id="eras">
+    <header class="section-head">
+      <p>چهار خاستگاه الهام</p>
+      <h2>دوره‌هایی که در فلز زنده‌اند</h2>
+    </header>
+    <div class="era-grid">
+      <article>
+        <span>۰۱</span>
+        <h3>اسطوره</h3>
+        <p>سیمرغ، آناهیتا و شاه‌ماران؛ فرم‌هایی که از شاهنامه و آیین‌های کهن به طلا ترجمه شده‌اند.</p>
+      </article>
+      <article>
+        <span>۰۲</span>
+        <h3>دربار</h3>
+        <p>میناکاری، مرصع‌کاری قاجار و نشان شیر و خورشید؛ شکوهی که برای گردن و دست بازطراحی شده.</p>
+      </article>
+      <article>
+        <span>۰۳</span>
+        <h3>طبیعت</h3>
+        <p>گل انار، سرو شیراز و فیروزهٔ معدن‌های خراسان؛ جواهر به‌مثابه باغ مینیاتور.</p>
+      </article>
+      <article>
+        <span>۰۴</span>
+        <h3>آسمان</h3>
+        <p>ماه گرفتگی، صورت‌های فلکی و حلقه‌های خورشیدی؛ زیوری برای شب‌های رصد و جشن.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="collection" id="collection">
+    <header class="section-head">
+      <p>خزانه‌ی این فصل</p>
+      <h2>قطعات محدود آتلیه</h2>
+    </header>
+    <div class="toolbar">
+      <div class="filters" id="filters">
+        <button class="chip on" data-filter="all">همه</button>
+        <button class="chip" data-filter="اسطوره">اسطوره</button>
+        <button class="chip" data-filter="دربار">دربار</button>
+        <button class="chip" data-filter="طبیعت">طبیعت</button>
+        <button class="chip" data-filter="آسمان">آسمان</button>
+      </div>
+      <label class="sort">
+        <span>چینش</span>
+        <select id="sortSelect">
+          <option value="featured">منتخب آتلیه</option>
+          <option value="price-asc">ارزان‌تر</option>
+          <option value="price-desc">گران‌تر</option>
+          <option value="rare">نادرتر</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <section class="atelier" id="atelier">
+    <div class="atelier-copy">
+      <p class="eyebrow">اتاق مخمل · با قرار قبلی</p>
+      <h2>خزانه را از نزدیک ببینید</h2>
+      <p>
+        قطعات سیمرغ در ویترین عمومی کامل دیده نمی‌شوند. در آتلیه، زیر نور جواهر،
+        عیار، وزن و قصهٔ هر اثر را با کارشناس مرور می‌کنید — بدون عجله، با چای و سکوت.
+      </p>
+      <ul class="atelier-meta">
+        <li>بازدید سی‌دقیقه‌ای خصوصی</li>
+        <li>امکان اندازه‌گیری انگشتر در محل</li>
+        <li>تهران، خیابان ولیعصر — پلاک پنهان</li>
+      </ul>
+    </div>
+    <form class="atelier-form" id="visitForm">
+      <h3>درخواست نوبت</h3>
+      <label>نام
+        <input type="text" name="name" required placeholder="مثلاً آناهیتا مرادی" />
+      </label>
+      <label>شماره تماس
+        <input type="tel" name="phone" required placeholder="۰۹۱۲…" />
+      </label>
+      <label>قطعه‌ای که می‌خواهید ببینید
+        <select name="piece" id="visitPiece"></select>
+      </label>
+      <button class="btn gold" type="submit">ثبت درخواست بازدید</button>
+      <p class="form-note">پس از ارسال، هماهنگ‌کنندهٔ آتلیه تا ۲۴ ساعت تماس می‌گیرد.</p>
+    </form>
+  </section>
+
+  <section class="journal" id="journal">
+    <header class="section-head">
+      <p>دفتر قصه‌ها</p>
+      <h2>افسانه‌ای که روی پوست می‌نشیند</h2>
+    </header>
+    <div class="journal-grid">
+      <article>
+        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ea0?auto=format&fit=crop&w=900&q=80" alt="" />
+        <div>
+          <span>اسطوره</span>
+          <h3>چرا سیمرغ روی سینه می‌نشیند؟</h3>
+          <p>پرنده‌ای که زال را پرورد، در جواهرسازی نماد شفا و دانایی شد؛ آویز سیمرغ برای لحظه‌هایی ساخته شده که باید تصمیم گرفت.</p>
+        </div>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80" alt="" />
+        <div>
+          <span>سنگ</span>
+          <h3>فیروزهٔ نیشابور، آبیِ کمیاب</h3>
+          <p>معدن‌های خراسان فیروزه‌ای می‌دهند که در نور عصر به سبز می‌زند. هر نگین در آتلیه با شناسنامهٔ معدن همراه است.</p>
+        </div>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80" alt="" />
+        <div>
+          <span>ساخت</span>
+          <h3>عیار ۱۸، نه بیشتر</h3>
+          <p>طلای خالص برای زیور روزانه نرم است. آتلیه سیمرغ روی عیار ۱۸ می‌ماند تا هم درخشش بماند، هم فرم افسانه از بین نرود.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <strong>سیمرغ آتلیه</strong>
+      <p>خانه‌ای برای زیورآلات اساطیری. ساخت تهران، سنگ از خراسان و بدخشان.</p>
+    </div>
+    <div>
+      <span>خزانه</span>
+      <a href="#collection">قطعات محدود</a>
+      <a href="#atelier">بازدید خصوصی</a>
+      <a href="#journal">قصه‌ها</a>
+    </div>
+    <div>
+      <span>تماس</span>
+      <a href="mailto:atelier@simurgh.gold">atelier@simurgh.gold</a>
+      <p>تهران · ولیعصر</p>
+    </div>
+  </footer>
+
+  <div class="search-layer" id="searchLayer" hidden>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="نام قطعه، سنگ، یا دوره…" autocomplete="off" />
+      <div id="searchResults"></div>
+    </div>
+  </div>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <header>
+      <h3>خزانه‌ی شما</h3>
+      <button class="icon-btn" id="closeCart" aria-label="بستن">×</button>
+    </header>
+    <div class="drawer-body" id="cartBody"></div>
+    <footer>
+      <p>جمع <b id="cartTotal">۰ تومان</b></p>
+      <button class="btn gold" id="checkoutBtn">ادامهٔ سفارش</button>
+    </footer>
+  </aside>
+
+  <aside class="drawer wish" id="wishDrawer" aria-hidden="true">
+    <header>
+      <h3>نشان‌شده‌ها</h3>
+      <button class="icon-btn" id="closeWish" aria-label="بستن">×</button>
+    </header>
+    <div class="drawer-body" id="wishBody"></div>
+  </aside>
+
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-card">
+      <button class="icon-btn close" id="closeModal" aria-label="بستن">×</button>
+      <div class="look" id="lookGlass">
+        <img id="modalImg" alt="" />
+        <div class="lens" id="lens"></div>
+      </div>
+      <div class="modal-copy">
+        <p class="eyebrow" id="modalEra"></p>
+        <h2 id="modalName"></h2>
+        <p class="price" id="modalPrice"></p>
+        <p class="story" id="modalStory"></p>
+        <dl class="specs" id="modalSpecs"></dl>
+        <div class="modal-actions">
+          <button class="btn gold" id="modalAdd">افزودن به خزانه</button>
+          <button class="btn ghost" id="modalWish">نشان کردن</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
