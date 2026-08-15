@@ -274,6 +274,8 @@ function closeOverlays() {
   $("scrim").hidden = true;
   $("cartDrawer").classList.remove("open");
   $("wishDrawer").classList.remove("open");
+  $("cartDrawer").hidden = true;
+  $("wishDrawer").hidden = true;
   $("cartDrawer").setAttribute("aria-hidden", "true");
   $("wishDrawer").setAttribute("aria-hidden", "true");
 }
@@ -282,6 +284,7 @@ function openDrawer(which) {
   closeOverlays();
   $("scrim").hidden = false;
   const el = $(which === "cart" ? "cartDrawer" : "wishDrawer");
+  el.hidden = false;
   el.classList.add("open");
   el.setAttribute("aria-hidden", "false");
   if (which === "wish") renderWish();
